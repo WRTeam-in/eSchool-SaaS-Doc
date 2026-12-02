@@ -1,0 +1,8 @@
+{
+    "label": "Student Entry & Exit",
+    "position": 14,
+    "link": {
+        "type": "generated-index",
+        "description": "Student QR code gate entry and exit tracking, gate logs, and reports for e-School SaaS"
+    }
+}

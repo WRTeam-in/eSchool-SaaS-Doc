@@ -77,4 +77,9 @@ If a school is deactivated:
 
 ![e-School SaaS](../../static/images/superadmin/create-school.png)
 
+:::info Related Guides
+- **Demo Schools:** Create and switch between multiple isolated demo school instances in [Demo Schools](./demo-schools.md).
+- **Single School Mode:** When running in [Single School Mode](../settings/deployment-mode.md), only one school can remain active and creating or toggling extra schools is disabled.
+:::
+
 

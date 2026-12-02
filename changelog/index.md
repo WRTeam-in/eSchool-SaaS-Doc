@@ -5,6 +5,15 @@ title: Changelog
 
 # Changelog
 
+## Version 1.14.0 (02 Dec 2026)
+
+- **[ADDED]** Auto reminder. [Click Here](../schooladmin/system-settings/auto-reminder)
+- **[ADDED]** Convert SaaS to single school or single to SaaS. [Click Here](../superadmin/settings/deployment-mode)
+- **[ADDED]** AI assistant. [Click Here](../schooladmin/system-settings/ai-assistant)
+- **[ADDED]** Student QR code attendance. [Click Here](../schooladmin/student-entry-exit/settings)
+- **[IMPROVED]** Better UI/UX.
+- **[IMPROVED]** Create multiple demo schools. [Click Here](../superadmin/schools/demo-schools)
+
 ## Version 1.13.0 (02 Nov 2026)
 
 - **[ADDED]** Result assessment. [Click Here](../schooladmin/result-assessment/overview)
