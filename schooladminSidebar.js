@@ -69,7 +69,7 @@ const sidebars = {
 
     {
       type: "category",
-      label: "Academic Calender",
+      label: "Schedule & attendance",
       items: [
         {
           type: "category",
@@ -91,6 +91,15 @@ const sidebars = {
           items: [
             "attendance/student-attendance",
             "attendance/month-wise-attendance"
+          ],
+        },
+        {
+          type: "category",
+          label: "Student Entry & Exit",
+          items: [
+            "student-entry-exit/settings",
+            "student-entry-exit/gate-log",
+            "student-entry-exit/reports",
           ],
         },
         "attendance/student-leave",
@@ -268,6 +277,8 @@ const sidebars = {
             { type: "doc", id: "manage-session-years", label: "Session Year" },
             "system-settings/leave-settings",
             "system-settings/additional-user-fields",
+            "system-settings/ai-assistant",
+            "system-settings/auto-reminder",
             "system-settings/whatsapp",
             "system-settings/meta-whatsapp-credentials",
             "system-settings/online-exam-terms-condition",

@@ -20,4 +20,8 @@ School admins can manage student and staff ID card settings here.
 
 ![e-School SaaS](../../static/images/schooladmin/staff-certificate-setting-2.png)
 
-This layout allows users to customize ID cards by selecting specific fields, uploading background images, and choosing colors and layout styles, ensuring a personalized design for both students and staff. 
+This layout allows users to customize ID cards by selecting specific fields, uploading background images, and choosing colors and layout styles, ensuring a personalized design for both students and staff.
+
+### Entry & Exit QR Code (Student ID Cards)
+
+When **Attendance Management** is active in your school's plan, student ID card settings include an **Entry & Exit QR code** section where you can choose **Off**, **Back side**, or **Front side** (with front placement position and QR size options). See [Student Entry & Exit](../student-entry-exit/settings.md) for setup and scanning details.
