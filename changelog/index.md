@@ -5,7 +5,7 @@ title: Changelog
 
 # Changelog
 
-## Version 1.14.0 (02 Dec 2026)
+## Version 1.14.0 (07 Dec 2026)
 
 - **[ADDED]** Auto reminder. [Click Here](../schooladmin/system-settings/auto-reminder)
 - **[ADDED]** Convert SaaS to single school or single to SaaS. [Click Here](../superadmin/settings/deployment-mode)
